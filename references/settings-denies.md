@@ -104,7 +104,9 @@ head list is deliberately short; every extra head is one more rule per
 glob. The matcher has no carve-outs: printing `.env.example` is denied here
 as the Read rule already denies it; an agent that needs the example's
 variable names lists them with a pattern search that prints the names
-before `=` and nothing after.
+before `=` and nothing after, and adds a name with
+`printf 'NAME=\n' >> .env.example`, since the Edit rule denies Edit and
+Write on it too.
 
 ### 3. Forbidden git and gh operations
 
@@ -230,7 +232,8 @@ On every run, compute three lists against the current settings:
   This covers a project whose sidecar is absent or unreadable (an
   unreadable sidecar only loses precision; it never blocks the run).
 - **stale**: entries of the current deny list that are owned and not
-  required, in their current order.
+  required, in their current order, except the three Edit self-denies
+  earlier versions wrote: those are kept, never stale (section 7).
 
 Merge rule for `permissions.deny`: keep every existing entry verbatim
 and in place, dropping only the stale ones; then append the missing

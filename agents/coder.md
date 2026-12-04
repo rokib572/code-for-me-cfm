@@ -52,7 +52,9 @@ layer, and nothing else.
   never read configuration ad hoc across the code, never write a literal
   secret (connection strings, API keys, passwords) into code. New
   configuration keys are listed in `.env.example` with a blank value, in
-  the same change.
+  the same change, appended with `printf 'NAME=\n' >> .env.example`: the
+  settings denies refuse Edit and Write on every `.env*` file, this one
+  included, and this append is the sanctioned route.
 - If the brief turns out ambiguous or contradicts the code you find, STOP
   and return the question — you cannot ask mid-task, and a guessed
   implementation costs more than a re-dispatch.

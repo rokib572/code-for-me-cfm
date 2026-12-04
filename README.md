@@ -1,10 +1,8 @@
-<p align="center">
-  <img src=".claude-plugin/icon.png" alt="cfm logo" width="160">
-</p>
+![cfm logo](.claude-plugin/icon.png)
 
 # cfm: Code For Me
 
-[![version](https://img.shields.io/badge/cfm-2.0.3-blue)](.claude-plugin/plugin.json)
+[![version](https://img.shields.io/badge/cfm-2.0.4-blue)](.claude-plugin/plugin.json)
 [![license](https://img.shields.io/badge/license-MIT-green)](#license)
 [![requires](https://img.shields.io/badge/requires-Claude_Code-8A2BE2)](https://code.claude.com)
 
@@ -263,6 +261,10 @@ A change to a procedure belongs in the matching document under `references/`; a 
 ## Privacy
 
 cfm runs entirely on your machine: no server, no account, no telemetry. It sends nothing off your machine. See [PRIVACY.md](PRIVACY.md).
+
+## Support
+
+Report a bug or a security concern in [GitHub Issues](https://github.com/rokib572/code-for-me-cfm/issues). Run `/cfm:doctor` first: its report usually names the fix.
 
 ## License
 
