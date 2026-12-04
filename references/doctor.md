@@ -310,7 +310,9 @@ Applies when `is_repo` or `env_files` is non-empty; otherwise note
 
 `is_repo` only. `git ls-files`; match each path and its basename against
 the merged `secret_globs` (config list plus the defaults — the set never
-shrinks; a `**/` prefix also matches at the root). Each match → failure
+shrinks; a `**/` prefix also matches at the root). Skip any path whose
+basename is exactly `.env.example`: the scaffold makes it tracked on
+purpose, and it holds names only. Each other match → failure
 `tracked file '<path>' matches secret glob '<glob>' (critical) — a secret
 that touched git history is burned — rotate it`. Add `no tracked secrets`
 to verified. Then `.git/hooks/pre-commit`: absent → warning `no pre-commit

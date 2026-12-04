@@ -31,4 +31,4 @@ cfm is a software development tool and is not intended for anyone under 18.
 
 ## Changes and contact
 
-Changes to this policy are published in this file in the [repository](https://github.com/rokib572/code-for-me). Questions: rokib572@gmail.com.
+Changes to this policy are published in this file in the [repository](https://github.com/rokib572/code-for-me-cfm). Questions: rokib572@gmail.com.

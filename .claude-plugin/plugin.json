@@ -2,13 +2,13 @@
   "name": "cfm",
   "displayName": "Code For Me",
   "description": "A configurable agentic development workflow for Claude Code: brainstorm, architecture decisions, config, plan, and phase-by-phase implementation with review gates. Ships Markdown, JSON, and YAML only: no code and no hooks. Requires Claude Code (terminal, IDE, or Desktop Code tab).",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "author": {
     "name": "Rokib Hassan",
     "email": "rokib572@gmail.com"
   },
-  "homepage": "https://github.com/rokib572/code-for-me#readme",
-  "repository": "https://github.com/rokib572/code-for-me",
+  "homepage": "https://github.com/rokib572/code-for-me-cfm#readme",
+  "repository": "https://github.com/rokib572/code-for-me-cfm",
   "license": "MIT",
   "keywords": [
     "workflow",
